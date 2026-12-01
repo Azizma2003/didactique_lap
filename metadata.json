@@ -1,0 +1,8 @@
+{
+  "name": "DIDACTIC LAB",
+  "description": "Plateforme interactive de micro-apprentissage comparant trois styles didactiques autour de la boucle FOR en Python.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

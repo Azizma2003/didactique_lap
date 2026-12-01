@@ -1,0 +1,8 @@
+# DIDACTIC LAB — Backend Python 3.11+
+# L'application fonctionne nativement avec la bibliothèque standard Python 3.11+
+# (http.server, sqlite3, ast, json, unittest) sans dépendance externe bloquante.
+# Dépendances optionnelles recommandées pour un déploiement ASGI/FastAPI étendu :
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+pytest>=8.3.0
